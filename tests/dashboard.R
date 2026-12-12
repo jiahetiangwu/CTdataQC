@@ -1,4 +1,4 @@
-library(CTdataQCrPackage)
+library(CTdataQC)
 
 dashboard_packages <- c("shiny", "bslib", "DT", "ggplot2")
 if (all(vapply(dashboard_packages, requireNamespace, logical(1), quietly = TRUE))) {

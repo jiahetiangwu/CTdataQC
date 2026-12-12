@@ -1,4 +1,4 @@
-library(CTdataQCrPackage)
+library(CTdataQC)
 
 dm <- data.frame(STUDYID = "TEST", DOMAIN = "DM", USUBJID = "001",
                  SUBJID = "001", SITEID = "A", SEX = "F", AGE = 200,

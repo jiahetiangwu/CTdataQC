@@ -1,4 +1,6 @@
-^CTdataQCrPackage\.Rproj$
+^CTdataQC\.Rproj$
 ^\.Rproj\.user$
 ^deploy$
 ^test_output$
+^report$
+^LICENSE\.md$

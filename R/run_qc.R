@@ -33,7 +33,7 @@ run_qc <- function(datasets) {
   summary <- qc_summary_tables(issues, checks, dataset_info)
   metadata <- list(
     qc_timestamp = timestamp,
-    package_version = as.character(getNamespaceVersion("CTdataQCrPackage")),
+    package_version = as.character(getNamespaceVersion("CTdataQC")),
     rule_version = "1.0",
     domains = domains,
     dataset_info = dataset_info,

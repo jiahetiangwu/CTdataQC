@@ -1,4 +1,4 @@
-library(CTdataQCrPackage)
+library(CTdataQC)
 
 fixture <- function(contents) {
   file <- tempfile(fileext = ".csv")
