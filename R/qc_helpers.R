@@ -23,7 +23,7 @@ validate_sdtm_column_names <- function(data) {
 read_qc_metadata <- local({
   cache <- new.env(parent = emptyenv())
   function(file) {
-    path <- system.file("extdata", file, package = "CTdataQCrPackage",
+    path <- system.file("extdata", file, package = "CTdataQC",
                         mustWork = TRUE)
     stamp <- file.info(path)[c("size", "mtime")]
     entry <- cache[[path]]

@@ -1,4 +1,4 @@
-library(CTdataQCrPackage)
+library(CTdataQC)
 
 source_ae <- data.frame(
   STUDYID = "TEST", DOMAIN = "AE", USUBJID = c("001", "002", "003"),

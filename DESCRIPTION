@@ -1,4 +1,4 @@
-Package: CTdataQCrPackage
+Package: CTdataQC
 Title: Clinical Trial Data Quality Control for SDTM Datasets
 Version: 0.0.0.9000
 Authors@R: c(
@@ -13,8 +13,7 @@ Description: Facilitates automated quality control of clinical trial datasets
     duplicates, controlled terminology, sequence numbers, dates, and
     within-domain and cross-domain consistency. Checks can be run from R or
     through an interactive 'shiny' dashboard.
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+License: MIT + file LICENSE
 Encoding: UTF-8
 Imports:
     jsonlite,
@@ -27,5 +26,5 @@ Suggests:
     writexl
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 8.1.2
-URL: https://github.com/jiahetiangwu/CTdataQCrPackage
-BugReports: https://github.com/jiahetiangwu/CTdataQCrPackage/issues
+URL: https://github.com/jiahetiangwu/CTdataQC
+BugReports: https://github.com/jiahetiangwu/CTdataQC/issues

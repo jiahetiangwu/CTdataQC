@@ -1,4 +1,4 @@
-library(CTdataQCrPackage)
+library(CTdataQC)
 
 rule_rows <- function(result, id) {
   result$issues[result$issues$rule_id == id, , drop = FALSE]
